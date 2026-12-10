@@ -1,4 +1,4 @@
-const CACHE='nazareth-day-shell-v13-3-20261210-1';
+const CACHE='nazareth-day-shell-v13-4-20261211-1';
 const base=new URL(self.registration.scope);const assets=['index.html','manifest.webmanifest','icon-192.png','icon-512.png','icon-maskable-512.png','apple-touch-icon.png','icon.svg'];
 const urls=assets.map(p=>new URL(p,base).href);const index=urls[0];
 self.addEventListener('install',event=>event.waitUntil((async()=>{const c=await caches.open(CACHE);await c.addAll(urls.map(u=>new Request(u,{cache:'reload'})));})()));
